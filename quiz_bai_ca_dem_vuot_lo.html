@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài Kiểm Tra Tương Tác - Bài Ca Đêm Vượt Lộ</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 font-sans">
+    <div class="container mx-auto p-6">
+        <h1 class="text-3xl font-bold text-center mb-6">Bài Kiểm Tra Tương Tác: Bài Ca Đêm Vượt Lộ - Anh Ngọc</h1>
+        <div class="bg-white p-6 rounded-lg shadow-lg">
+            <h2 class="text-xl font-semibold mb-4">Phần 1: Trắc Nghiệm (3.0 điểm)</h2>
+            <form id="quizForm" class="space-y-6">
+                <!-- Câu 1 -->
+                <div class="border p-4 rounded-lg">
+                    <p class="font-medium">Câu 1: Những từ ngữ và hình ảnh nào trong bài thơ cho thấy không khí căng thẳng, nguy hiểm nhưng vẫn bình yên, thanh thản?</p>
+                    <label><input type="radio" name="q1" value="A"> A. “bầy chim bay về tổ”, “giọng trầm giao cảm”, “đêm dịu dàng nếp trán tỏa bình yên”</label><br>
+                    <label><input type="radio" name="q1" value="B"> B. “vui vẻ”, “náo nhiệt”, “sôi động”</label><br>
+                    <label><input type="radio" name="q1" value="C"> C. “buồn bã”, “u ám”, “tuyệt vọng”</label><br>
+                    <label><input type="radio" name="q1" value="D"> D. “hào hứng”, “phấn khởi”, “hùng hồn”</label>
+                </div>
+                <!-- Câu 2 -->
+                <div class="border p-4 rounded-lg">
+                    <p class="font-medium">Câu 2: Hình ảnh "bầy chim bay về tổ" gợi tả điều gì?</p>
+                    <label><input type="radio" name="q2" value="A"> A. Sự náo nhiệt của thiên nhiên</label><br>
+                    <label><input type="radio" name="q2" value="B"> B. Nỗi nhớ nhà, khát khao về với gia đình</label><br>
+                    <label><input type="radio" name="q2" value="C"> C. Vẻ đẹp của thiên nhiên hoang dã</label><br>
+                    <label><input type="radio" name="q2" value="D"> D. Sự tự do trong cuộc sống</label>
+                </div>
+                <!-- Câu 3 -->
+                <div class="border p-4 rounded-lg">
+                    <p class="font-medium">Câu 3: Câu thơ "Giọt nắng cuối cùng lung linh hình nốt nhạc" sử dụng biện pháp tu từ nào?</p>
+                    <label><input type="radio" name="q3" value="A"> A. Ẩn dụ</label><br>
+                    <label><input type="radio" name="q3" value="B"> B. Nhân hóa</label><br>
+                    <label><input type="radio" name="q3" value="C"> C. So sánh</label><br>
+                    <label><input type="radio" name="q3" value="D"> D. Hoán dụ</label>
+                </div>
+                <!-- Câu 4 -->
+                <div class="border p-4 rounded-lg">
+                    <p class="font-medium">Câu 4: Cảm hứng chủ đạo của bài thơ là gì?</p>
+                    <label><input type="radio" name="q4" value="A"> A. Tình yêu thiên nhiên</label><br>
+                    <label><input type="radio" name="q4" value="B"> B. Tình đồng đội và ý chí chiến đấu trong chiến tranh</label><br>
+                    <label><input type="radio" name="q4" value="C"> C. Nỗi buồn xa cách quê hương</label><br>
+                    <label><input type="radio" name="q4" value="D"> D. Khát vọng tự do và hòa bình</label>
+                </div>
+                <!-- Câu 5 -->
+                <div class="border p-4 rounded-lg">
+                    <p class="font-medium">Câu 5: Hình ảnh "Vòng tay mở ôm choàng vai bè bạn" thể hiện</p>
+                    <label><input type="radio" name="q5" value="A"> A. Tình yêu đôi lứa</label><br>
+                    <label><input type="radio" name="q5" value="B"> B. Tình đồng đội sâu sắc và sự động viên lẫn nhau</label><br>
+                    <label><input type="radio" name="q5" value="C"> C. Sự sợ hãi trước kẻ thù</label><br>
+                    <label><input type="radio" name="q5" value="D"> D. Niềm vui chiến thắng</label>
+                </div>
+                <!-- Câu 6 -->
+                <div class="border p-4 rounded-lg">
+                    <p class="font-medium">Câu 6: Cấu trúc bài thơ được tổ chức theo mạch cảm xúc nào?</p>
+                    <label><input type="radio" name="q6" value="A"> A. Từ miêu tả khung cảnh đến thể hiện tâm trạng và ý chí chiến đấu</label><br>
+                    <label><input type="radio" name="q6" value="B"> B. Từ tâm trạng buồn bã đến niềm vui chiến thắng</label><br>
+                    <label><input type="radio" name="q6" value="C"> C. Từ cảnh thiên nhiên đến hoài niệm quá khứ</label><br>
+                    <label><input type="radio" name="q6" value="D"> D. Từ nỗi nhớ nhà đến quyết tâm ra đi</label>
+                </div>
+                <button type="button" onclick="checkAnswers()" class="bg-blue-500 text-white px-4 py-2 rounded hover:bg-blue-600">Kiểm Tra Đáp Án</button>
+                <div id="result" class="mt-4"></div>
+            </form>
+
+            <h2 class="text-xl font-semibold mt-8 mb-4">Phần 2: Tự Luận (3.0 điểm)</h2>
+            <form id="essayForm" class="space-y-6">
+                <!-- Câu 7 -->
+                <div class="border p-4 rounded-lg">
+                    <p class="font-medium">Câu 7: Phân tích ý nghĩa của hình ảnh "Ngôi sao chiều đã mọc phía quê hương" trong bài thơ.</p>
+                    <textarea id="q7" rows="5" class="w-full p-2 border rounded"></textarea>
+                    <button type="button" onclick="showHint(7)" class="mt-2 bg-gray-500 text-white px-4 py-2 rounded hover:bg-gray-600">Xem Gợi Ý</button>
+                    <div id="hint7" class="mt-2 hidden text-gray-700"></div>
+                </div>
+                <!-- Câu 8 -->
+                <div class="border p-4 rounded-lg">
+                    <p class="font-medium">Câu 8: Hãy nhận xét về tác dụng của các biện pháp tu từ điệp từ và điệp vần trong bài thơ.</p>
+                    <textarea id="q8" rows="5" class="w-full p-2 border rounded"></textarea>
+                    <button type="button" onclick="showHint(8)" class="mt-2 bg-gray-500 text-white px-4 py-2 rounded hover:bg-gray-600">Xem Gợi Ý</button>
+                    <div id="hint8" class="mt-2 hidden text-gray-700"></div>
+                </div>
+                <!-- Câu 9 -->
+                <div class="border p-4 rounded-lg">
+                    <p class="font-medium">Câu 9: Từ thông điệp của bài thơ, bạn có suy nghĩ gì về tinh thần và trách nhiệm của thế hệ trẻ trong việc gìn giữ, phát huy những giá trị của dân tộc?</p>
+                    <textarea id="q9" rows="5" class="w-full p-2 border rounded"></textarea>
+                    <button type="button" onclick="showHint(9)" class="mt-2 bg-gray-500 text-white px-4 py-2 rounded hover:bg-gray-600">Xem Gợi Ý</button>
+                    <div id="hint9" class="mt-2 hidden text-gray-700"></div>
+                </div>
+                <button type="button" onclick="submitEssay()" class="bg-green-500 text-white px-4 py-2 rounded hover:bg-green-600">Nộp Bài Tự Luận</button>
+                <div id="essayResult" class="mt-4"></div>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        function checkAnswers() {
+            const answers = {
+                q1: 'A',
+                q2: 'B',
+                q3: 'A',
+                q4: 'B',
+                q5: 'B',
+                q6: 'A'
+            };
+            let score = 0;
+            let total = 6;
+            let resultText = '';
+
+            for (let i = 1; i <= 6; i++) {
+                const selected = document.querySelector(`input[name="q${i}"]:checked`);
+                if (selected) {
+                    if (selected.value === answers[`q${i}`]) {
+                        score++;
+                    } else {
+                        resultText += `Câu ${i}: Sai. Đáp án đúng là ${answers[`q${i}`]}.<br>`;
+                    }
+                } else {
+                    resultText += `Câu ${i}: Chưa chọn đáp án.<br>`;
+                }
+            }
+
+            resultText = `Điểm: ${score}/${total}<br>` + resultText;
+            document.getElementById('result').innerHTML = resultText;
+        }
+
+        function showHint(questionNumber) {
+            const hints = {
+                7: `Hình ảnh: Ngôi sao xuất hiện hướng về quê hương. Ý nghĩa: Biểu tượng hy vọng, niềm tin; Quê hương như ngọn đèn dẫn đường; Động lực tinh thần cho chiến sĩ.`,
+                8: `Điệp từ: "Ngồi lại đây" được lặp lại ở đầu các khổ thơ, tạo nhịp điệu chậm rãi, nhấn mạnh tư thế của người lính: dừng lại để cảm nhận, để chuẩn bị, để vững vàng hơn. Điệp vần: Vần "a" được sử dụng lặp lại ở cuối các câu thơ: "qua", "qua", "ta", "quê hương", "qua đường". Tác dụng: Tạo nên âm hưởng trầm lắng, da diết, gợi lên những suy tư sâu sắc của người lính trước giờ hành quân.`,
+                9: `Xác định thông điệp: Bài thơ truyền tải thông điệp về sự dũng cảm, kiên cường, sẵn sàng hy sinh của thế hệ cha ông để giành lấy độc lập, tự do. Liên hệ bản thân: Tự nhận thức về trách nhiệm của mình trong việc học tập, rèn luyện để xây dựng đất nước. Thế hệ trẻ cần phải phát huy tinh thần đoàn kết, không ngại khó khăn để vượt qua những "đêm vượt lộ" của thời đại mới. Tham gia các hoạt động xã hội, có thể lấy ví dụ cụ thể: tham gia các hoạt động xã hội, tình nguyện, hoặc đơn giản là nỗ lực trong học tập để cống hiến cho đất nước.`
+            };
+            const hintDiv = document.getElementById(`hint${questionNumber}`);
+            hintDiv.innerHTML = hints[questionNumber];
+            hintDiv.classList.toggle('hidden');
+        }
+
+        function submitEssay() {
+            const q7 = document.getElementById('q7').value;
+            const q8 = document.getElementById('q8').value;
+            const q9 = document.getElementById('q9').value;
+            let essayResult = 'Bài tự luận đã được nộp:<br>';
+            if (q7) essayResult += '<strong>Câu 7:</strong> ' + q7 + '<br>';
+            else essayResult += '<strong>Câu 7:</strong> Chưa trả lời.<br>';
+            if (q8) essayResult += '<strong>Câu 8:</strong> ' + q8 + '<br>';
+            else essayResult += '<strong>Câu 8:</strong> Chưa trả lời.<br>';
+            if (q9) essayResult += '<strong>Câu 9:</strong> ' + q9 + '<br>';
+            else essayResult += '<strong>Câu 9:</strong> Chưa trả lời.<br>';
+            essayResult += 'Giáo viên sẽ kiểm tra và phản hồi sau.';
+            document.getElementById('essayResult').innerHTML = essayResult;
+        }
+    </script>
+</body>
+</html>
